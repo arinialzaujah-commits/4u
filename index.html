@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#100d25"><title>A Little New Year Universe ✦ 2027</title>
+<style>
+:root{--pink:#ff9fc9;--gold:#ffe09a;--lav:#cbbaff;--mint:#a9f0df}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at 10% 10%,#48346d 0,transparent 34%),radial-gradient(ellipse at 90% 45%,#51294f 0,transparent 32%),linear-gradient(145deg,#090b1c,#17122e 58%,#261633);color:#fff;font-family:Arial,sans-serif;overflow-x:hidden}
+#sky{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
+.wrap{position:relative;z-index:1;width:min(850px,92%);margin:auto}
+button{font:700 .86rem Arial;border:0;border-radius:30px;padding:13px 19px;background:linear-gradient(110deg,var(--pink),var(--gold));color:#24152e;cursor:pointer;box-shadow:0 8px 25px #ff9fc933;transition:transform .2s,filter .2s}
+button:hover{transform:translateY(-3px) scale(1.04);filter:brightness(1.08)}
+.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:45px 0;position:relative}
+.kicker,.tag{font-size:.7rem;letter-spacing:4px;text-transform:uppercase;color:var(--gold);font-weight:800}
+h1{font-size:clamp(3.5rem,14vw,8rem);line-height:.84;letter-spacing:-6px;margin:25px 0 15px;background:linear-gradient(120deg,#fff,var(--gold),var(--pink));background-clip:text;color:transparent;animation:titleGlow 4s ease-in-out infinite alternate;filter:drop-shadow(0 0 20px #ff9fc944)}
+@keyframes titleGlow{from{filter:drop-shadow(0 0 8px #ff9fc933)}to{filter:drop-shadow(0 0 30px #ffe09a88)}}
+.year{font-size:2rem;letter-spacing:12px;font-weight:900;animation:float 3s ease-in-out infinite}
+.hero p{max-width:540px;color:#e1dced;line-height:1.8}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.scrollhint{margin-top:40px;color:#cfc5e2;font-size:.72rem;letter-spacing:2px;animation:bob 1.8s infinite}
+.scrollhint span{display:block;font-size:1.4rem;margin-top:8px}@keyframes bob{50%{transform:translateY(7px)}}
+section{margin:34px 0;padding:clamp(22px,5vw,36px);border:1px solid #ffffff24;border-radius:26px;background:#ffffff0d;backdrop-filter:blur(13px);box-shadow:0 18px 55px #0002;animation:rise .8s both}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+h2{font:700 clamp(1.8rem,6vw,2.8rem) Georgia,serif;margin:10px 0 15px}p{line-height:1.85;color:#e4dff0;font-size:.98rem}.muted{font-size:.82rem;color:#bcb3d2}
+.music{display:flex;gap:16px;align-items:center;background:#0b0d20;border:1px solid #ffffff20;padding:18px;border-radius:20px;margin-top:18px}
+.disc{width:66px;height:66px;flex:none;border-radius:50%;display:grid;place-items:center;background:conic-gradient(#f7d78e,#f59bc5,#9b8ad9,#f7d78e);font-size:1.7rem;animation:spin 7s linear infinite;box-shadow:0 0 25px #ff9fc944}
+@keyframes spin{to{transform:rotate(360deg)}}
+.music b{display:block;margin-bottom:5px}.music a{display:inline-block;margin-top:9px;text-decoration:none;background:linear-gradient(100deg,var(--pink),var(--gold));color:#27162e;padding:9px 13px;border-radius:22px;font-size:.75rem;font-weight:800}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:13px;margin-top:20px}
+.gift{min-height:180px;border:1px solid #ffffff26;border-radius:21px;background:linear-gradient(145deg,#ffffff13,#ffffff06);padding:20px 14px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;transition:transform .3s,border-color .3s;position:relative;overflow:hidden}
+.gift:hover{transform:translateY(-7px) rotate(-.6deg);border-color:#ffe09a88}
+.gift:before{content:"";position:absolute;top:-70%;left:-40%;width:35%;height:250%;background:#ffffff16;transform:rotate(25deg);transition:left .7s}
+.gift:hover:before{left:120%}
+.gift .ico{font-size:2.5rem;animation:giftFloat 3s ease-in-out infinite;filter:drop-shadow(0 5px 10px #ff9fc955)}
+.gift:nth-child(2n) .ico{animation-delay:.8s}@keyframes giftFloat{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-8px) rotate(5deg)}}
+.gift b{color:var(--gold)}.gift small{color:#d9d1e9;line-height:1.5}.gift button{margin-top:5px;font-size:.74rem;padding:10px 15px;position:relative;z-index:1}
+.reveal{display:none;margin-top:9px;padding:13px;border-radius:14px;background:#080b1c;color:#f5e9ff;font-size:.88rem;line-height:1.65}
+.reveal.show{display:block;animation:pop .4s cubic-bezier(.2,.8,.2,1)}@keyframes pop{from{opacity:0;transform:translateY(12px) scale(.88)}to{opacity:1;transform:none}}
+.letter{background:#fff8ec;color:#4a3550;border-radius:18px;padding:23px;box-shadow:0 12px 35px #0002;transform:rotate(-.4deg);position:relative}
+.letter:after{content:"♡";position:absolute;right:18px;bottom:7px;color:#e69ab9;font-size:2rem;animation:heartbeat 1.7s infinite}@keyframes heartbeat{50%{transform:scale(1.25)}}
+.letter p{color:#4a3550;font-family:Georgia,serif}.timeline{border-left:2px solid #c5a7ee;margin:24px 0 0 8px;padding-left:20px}.event{position:relative;margin:0 0 23px}.event:before{content:"";position:absolute;left:-27px;top:5px;width:11px;height:11px;border-radius:50%;background:var(--gold);box-shadow:0 0 13px var(--gold)}.event b{color:var(--gold)}
+.counter{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:18px}
+.bigend{text-align:center;background:transparent;box-shadow:none;border:0;padding-bottom:70px}.big{font-size:clamp(2.3rem,9vw,5rem);font-weight:1000;line-height:.95;color:var(--gold);margin:20px 0;animation:titleGlow 3s infinite alternate}
+#toast{position:fixed;z-index:10;bottom:20px;left:50%;transform:translate(-50%,20px);opacity:0;background:#fff4d9;color:#24152e;padding:12px 18px;border-radius:30px;font-weight:800;font-size:.82rem;transition:.3s;pointer-events:none;white-space:nowrap}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+footer{text-align:center;color:#aaa1c2;font-size:.73rem;padding:0 0 30px;position:relative;z-index:1}
+@media(max-width:560px){.grid{grid-template-columns:1fr 1fr}.gift{min-height:190px;padding:14px 8px}.music{align-items:flex-start}.year{letter-spacing:7px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
+
+/* Cute cartoon friends parade */
+.cartoon-stage{height:190px;width:min(440px,95%);margin:0 auto 8px;position:relative;display:flex;align-items:flex-end;justify-content:center;gap:12px;isolation:isolate}
+.toon{width:112px;height:145px;position:relative;filter:drop-shadow(0 12px 16px #0005);transform-origin:bottom center;animation:toonBob 2.4s ease-in-out infinite}
+.toon:nth-child(2){animation-delay:-.8s}.toon:nth-child(3){animation-delay:-1.4s}
+.toon .body{position:absolute;bottom:4px;left:13px;width:86px;height:91px;border-radius:48% 48% 42% 42%;background:var(--toon);border:3px solid #fff8;box-shadow:inset -10px -8px 0 #00000012}
+.toon .eye{position:absolute;top:38px;width:8px;height:12px;border-radius:50%;background:#38233e;z-index:2}
+.toon .eye.l{left:35px}.toon .eye.r{right:35px}
+.toon .cheek{position:absolute;top:56px;width:13px;height:7px;border-radius:50%;background:#ff8eaa;opacity:.8;z-index:2}
+.toon .cheek.l{left:22px}.toon .cheek.r{right:22px}
+.toon .mouth{position:absolute;top:54px;left:48px;width:13px;height:9px;border-bottom:3px solid #38233e;border-radius:0 0 50% 50%;z-index:2}
+.toon .arm{position:absolute;z-index:-1;top:65px;width:32px;height:13px;border:7px solid var(--toon);border-radius:20px}
+.toon .arm.left{left:-4px;transform:rotate(25deg)}.toon .arm.right{right:-4px;transform-origin:left center;animation:wave .7s ease-in-out infinite alternate}
+.toon .foot{position:absolute;bottom:0;width:24px;height:15px;background:#44304d;border-radius:50%}
+.toon .foot.l{left:25px}.toon .foot.r{right:25px}
+.toon .spark{position:absolute;top:0;left:46%;font-size:22px;animation:sparkTurn 3s linear infinite}
+.toon.pink{--toon:#ff9fc9}.toon.lilac{--toon:#cbbaff}.toon.mint{--toon:#a9f0df}
+.toon.lilac{transform:scale(.88);animation-delay:-.5s}.toon.mint{transform:scale(.94);animation-delay:-1s}
+@keyframes toonBob{0%,100%{translate:0 0;rotate:-2deg}50%{translate:0 -13px;rotate:2deg}}
+@keyframes wave{from{rotate:-25deg}to{rotate:35deg}}
+@keyframes sparkTurn{to{rotate:360deg}}
+.cartoon-caption{font-size:.72rem;letter-spacing:2px;color:#f4d9ff;margin:2px 0 12px;text-shadow:0 0 12px #ff9fc9}
+@media(max-width:420px){.cartoon-stage{height:160px;gap:0}.toon{scale:.86}.cartoon-caption{font-size:.64rem}}
+
+
+/* Surprise party overlay: cartoon-style New Year explosion */
+.party-overlay{display:none;position:fixed;inset:0;z-index:99;overflow:hidden;background:radial-gradient(circle at 50% 35%,#57316e 0,#211437 48%,#090b1c 100%);align-items:center;justify-content:center;text-align:center;padding:24px}
+.party-overlay.active{display:flex;animation:partyFade .35s ease both}
+@keyframes partyFade{from{opacity:0}to{opacity:1}}
+.party-inner{position:relative;z-index:2;width:min(620px,100%);animation:partyPop .65s cubic-bezier(.15,1.5,.35,1) both}
+@keyframes partyPop{from{transform:scale(.25) rotate(-9deg);opacity:0}to{transform:scale(1) rotate(0);opacity:1}}
+.party-boom{font-size:clamp(2.8rem,12vw,6rem);font-weight:1000;line-height:.9;color:#ffe09a;text-shadow:4px 5px 0 #e56ca8,0 0 35px #ffe09a99;animation:boomBounce .8s ease-in-out infinite alternate}
+@keyframes boomBounce{to{transform:scale(1.06) rotate(2deg)}}
+.party-year{font-size:clamp(3.8rem,17vw,8rem);font-weight:1000;letter-spacing:-5px;color:#fff;background:linear-gradient(90deg,#fff,#ffe09a,#ff9fc9,#cbbaff);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 0 18px #ff9fc9);animation:yearWiggle 1.2s ease-in-out infinite}
+@keyframes yearWiggle{0%,100%{transform:rotate(-3deg) scale(1)}50%{transform:rotate(3deg) scale(1.06)}}
+.party-friends{display:flex;justify-content:center;align-items:flex-end;gap:clamp(0px,3vw,18px);height:170px;margin:8px auto 4px}
+.party-toon{width:clamp(75px,20vw,115px);height:130px;position:relative;border-radius:48% 48% 40% 40%;background:var(--c);border:5px solid #fff9;box-shadow:inset -12px -12px #00000012,0 12px 25px #0005;animation:partyDance .42s ease-in-out infinite alternate;transform-origin:bottom}
+.party-toon:nth-child(2){animation-delay:-.2s;scale:.85}.party-toon:nth-child(3){animation-delay:-.32s;scale:.95}
+@keyframes partyDance{from{transform:rotate(-12deg) translateY(0)}to{transform:rotate(12deg) translateY(-22px)}}
+.party-toon:before{content:"•  •";white-space:pre;position:absolute;top:35px;left:0;right:0;color:#39223f;font-size:27px;font-weight:1000;letter-spacing:9px}
+.party-toon:after{content:"⌣";position:absolute;top:54px;left:0;right:0;color:#39223f;font-size:32px;font-weight:bold}
+.party-toon .party-cheeks{position:absolute;top:68px;left:13px;right:13px;height:10px;border-radius:50%;background:radial-gradient(ellipse at 10% 50%,#ff719c 0 7px,transparent 9px),radial-gradient(ellipse at 90% 50%,#ff719c 0 7px,transparent 9px)}
+.party-toon .party-hat{position:absolute;left:24%;top:-38px;width:52%;height:48px;background:#ffe09a;clip-path:polygon(50% 0,100% 100%,0 100%);transform:rotate(-8deg);filter:drop-shadow(0 4px 0 #ff9fc9)}
+.party-spark{position:absolute;font-size:clamp(1.7rem,6vw,3.4rem);animation:sparkFly 1.2s ease-in-out infinite alternate}
+.party-spark.a{left:5%;top:12%}.party-spark.b{right:7%;top:18%;animation-delay:-.6s}.party-spark.c{left:12%;bottom:15%;animation-delay:-.3s}.party-spark.d{right:12%;bottom:12%;animation-delay:-.9s}
+@keyframes sparkFly{to{transform:translateY(-22px) rotate(25deg) scale(1.25)}}
+.party-sub{font-size:clamp(.95rem,3vw,1.2rem);font-weight:800;color:#fff;margin:10px 0 20px;text-shadow:0 2px 12px #0008}
+.party-close{background:#fff;color:#39223f;padding:13px 22px}
+.party-ring{position:absolute;width:16px;height:16px;border:5px solid #ffe09a;border-radius:50%;animation:ringBurst 1.1s ease-out infinite;opacity:0}
+.party-ring.r1{left:18%;top:28%}.party-ring.r2{right:18%;top:35%;animation-delay:.35s}.party-ring.r3{left:50%;top:12%;animation-delay:.7s}
+@keyframes ringBurst{0%{transform:scale(.2);opacity:1}100%{transform:scale(8);opacity:0}}
+.party-overlay .party-confetti{position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(circle,#ff9fc9 0 4px,transparent 5px),radial-gradient(circle,#ffe09a 0 5px,transparent 6px),radial-gradient(circle,#a9f0df 0 4px,transparent 5px),radial-gradient(circle,#cbbaff 0 5px,transparent 6px);background-size:83px 97px,121px 113px,149px 137px,103px 151px;animation:partyRain 2s linear infinite;opacity:.8}
+@keyframes partyRain{from{background-position:0 -150px,30px -200px,60px -120px,90px -180px}to{background-position:0 600px,30px 500px,60px 650px,90px 550px}}
+
+</style></head><body>
+<canvas id="sky"></canvas><div class="wrap">
+<header class="hero"><div class="kicker">✧ a tiny universe made for you ✧</div>
+<div class="cartoon-stage" aria-label="Three cute cartoon friends waving">
+  <div class="toon pink"><span class="spark">✦</span><div class="arm left"></div><div class="arm right"></div><div class="body"><i class="eye l"></i><i class="eye r"></i><i class="cheek l"></i><i class="cheek r"></i><i class="mouth"></i></div><i class="foot l"></i><i class="foot r"></i></div>
+  <div class="toon lilac"><span class="spark">✧</span><div class="arm left"></div><div class="arm right"></div><div class="body"><i class="eye l"></i><i class="eye r"></i><i class="cheek l"></i><i class="cheek r"></i><i class="mouth"></i></div><i class="foot l"></i><i class="foot r"></i></div>
+  <div class="toon mint"><span class="spark">★</span><div class="arm left"></div><div class="arm right"></div><div class="body"><i class="eye l"></i><i class="eye r"></i><i class="cheek l"></i><i class="cheek r"></i><i class="mouth"></i></div><i class="foot l"></i><i class="foot r"></i></div>
+</div><div class="cartoon-caption">✦ YOUR LITTLE 2027 FRIENDS ARE HERE ✦</div><h1>HAPPY<br>NEW YEAR</h1><div class="year">2027 ♡</div>
+<p>To my favorite people: this isn't just a greeting. It's a little collection of surprises, wishes, and tiny gifts made with love. Explore everything—there are secrets waiting for you. 🥹</p>
+<button onclick="document.getElementById('soundtrack').scrollIntoView({behavior:'smooth'})">LET THE MAGIC BEGIN ✨</button><div class="scrollhint">SCROLL TO DISCOVER<span>⌄</span></div></header>
+
+<section id="soundtrack"><div class="tag">01 — THE SOUNDTRACK</div><h2>Play this while you read ♡</h2><p>Putar lagu ini dulu yaaa. Biar vibes-nya makin dapet sambil baca semua pesan kecil dari gue buat kalian.</p>
+<div class="music"><div class="disc">♫</div><div><b>Count on Me</b><span class="muted">Bruno Mars · our little friendship soundtrack</span><br><a href="https://open.spotify.com/search/Count%20on%20Me%20Bruno%20Mars" target="_blank" rel="noopener">PLAY ON SPOTIFY ↗</a></div></div><p class="muted">Lagu dibuka di Spotify dan perlu diputar manual. Browser biasanya nggak mengizinkan musik autoplay.</p></section>
+
+<section><div class="tag">02 — OPEN WHEN YOU NEED A SMILE</div><h2>Six little gifts for you 🎁</h2><p>Pick any gift box. Each one has a different surprise. Jangan cuma buka satu yaaa!</p><div class="grid">
+<div class="gift"><div class="ico">💌</div><b>A letter for you</b><small>Some words I really want you to hear.</small><button onclick="reveal(this,'letter')">OPEN GIFT</button><div class="reveal" id="letter">You are appreciated more than you probably realize. Thank you for showing up, for being yourself, and for making ordinary days a little brighter. Jangan lupa kalau keberadaan kalian berarti. ♡</div></div>
+<div class="gift"><div class="ico">🌠</div><b>A wish from the stars</b><small>A little wish picked just for you.</small><button onclick="randomWish()">REVEAL WISH</button><div class="reveal" id="wish"></div></div>
+<div class="gift"><div class="ico">🎟️</div><b>Friendship coupon</b><small>A tiny voucher, valid all year.</small><button onclick="reveal(this,'coupon')">CLAIM IT</button><div class="reveal" id="coupon">🎟️ ONE FREE RANDOM CHECK-IN — boleh tiba-tiba cerita, curhat, atau kirim hal random. No need to be perfect. Just be you.</div></div>
+<div class="gift"><div class="ico">🧸</div><b>Comfort package</b><small>For days that feel a little too much.</small><button onclick="reveal(this,'comfort')">OPEN PACKAGE</button><div class="reveal" id="comfort">Take a breath. You don't need to solve everything today. Istirahat kalau capek, makan yang cukup, and give yourself the same kindness you give other people. 🌷</div></div>
+<div class="gift"><div class="ico">🔮</div><b>Future-you message</b><small>A note from the version of you one year later.</small><button onclick="reveal(this,'future')">PEEK INSIDE</button><div class="reveal" id="future">Hey, look at you. You made it through things you once thought would be difficult. I hope you're proud—not because everything was perfect, but because you kept learning and growing. ♡</div></div>
+<div class="gift"><div class="ico">🏆</div><b>Official 2027 award</b><small>Because everyone deserves one.</small><button onclick="randomAward()">UNWRAP AWARD</button><div class="reveal" id="award"></div></div><div class="gift"><div class="ico">🎆</div><b>THE BIG NEW YEAR BOOM</b><small>Open this when you're ready to party.</small><button onclick="openParty()">UNLOCK THE PARTY 💥</button><div class="reveal">SURPRISEEEE!! A whole cartoon countdown party just for you! 🎉</div></div></div></section>
+
+<section><div class="tag">03 — A NOTE FROM ME</div><h2>Dear, my favorite humans 💗</h2><div class="letter">
+<p><b>HAPPYYYY NEW YEAR, GUYSSSS!!</b> 🎆</p><p>WKWKWK akhirnya kita sampai juga di tahun yang baru. Makasih udah jadi bagian dari hari-hari gue. Dari obrolan random, jokes nggak jelas, ketawa bareng, sampai momen kecil yang mungkin kelihatannya biasa aja—ternyata semuanya bisa jadi kenangan.</p>
+<p>Gue harap 2027 jadi tahun yang baik buat kalian. Semoga hal-hal yang lagi kalian usahain pelan-pelan menemukan jalannya. Semoga lebih banyak kabar baik, kesempatan baru, dan alasan buat bahagia. And please, be proud of how far you've come.</p>
+<p>Let's make more memories, take more pictures, laugh at the dumbest things, and keep cheering for each other. Kita nggak harus selalu punya hari yang sempurna. Yang penting, jangan lupa kalau kita semua masih punya kesempatan buat mulai lagi.</p>
+<p>Thank you for being part of my story. I hope this year gives you beautiful moments, kind people, and everything your heart has been quietly wishing for.</p><p><b>LOVE YOU GUYSSS. LET'S MAKE 2027 OUR YEAR!!</b> 🫶</p></div></section>
+
+<section><div class="tag">04 — YOUR 2027 MINI QUEST</div><h2>Little missions, big memories ✨</h2><p>Bukan target yang berat—cuma ide kecil biar tahun ini punya banyak cerita.</p><div class="timeline">
+<div class="event"><b>01 · Try something new</b><p>Do one thing you've always been curious about.</p></div><div class="event"><b>02 · Capture the ordinary</b><p>Take a photo of a random happy moment. Someday it'll mean a lot.</p></div><div class="event"><b>03 · Say the nice thing</b><p>Tell someone you appreciate them. Don't keep every kind word to yourself.</p></div><div class="event"><b>04 · Celebrate small wins</b><p>Even tiny progress deserves a little celebration.</p></div></div></section>
+
+<section><div class="tag">05 — THE WISH JAR</div><h2>Pick a number, get a message 🫙</h2><p>Choose one. Anggap aja ini pesan random yang semesta titipin buat kalian hari ini hehe.</p><div class="counter"><button onclick="jar(0)">01 ✦</button><button onclick="jar(1)">02 ✦</button><button onclick="jar(2)">03 ✦</button></div><div id="jarMsg" class="reveal" style="text-align:center;margin-top:16px"></div></section>
+
+<section class="bigend"><div class="tag">06 — UNTIL WE MEET IN MORE MEMORIES</div><div class="big">HAVE THE<br>BEST YEAR<br>EVER!!</div><p>Semoga 2027 baik banget sama kalian.<br>More laughter. More courage. More lovely surprises.<br>And more moments together. ♡</p><button onclick="celebrate()">ONE LAST SURPRISE 🎆</button><p class="muted" style="margin-top:25px">with love & good vibes,<br><b style="color:var(--gold)">— Arini ♡</b></p></section>
+</div><footer>made with ♡ by Arini · 2027 · for my favorite people</footer><div id="toast">A little magic for you ✨</div><div class="party-overlay" id="partyOverlay" role="dialog" aria-modal="true" aria-label="Cartoon New Year celebration">
+<div class="party-confetti"></div><span class="party-spark a">🎉</span><span class="party-spark b">✨</span><span class="party-spark c">🎊</span><span class="party-spark d">💥</span>
+<i class="party-ring r1"></i><i class="party-ring r2"></i><i class="party-ring r3"></i>
+<div class="party-inner"><div class="party-boom">DUARRR!!</div><div class="party-year">2027!</div>
+<div class="party-friends"><div class="party-toon" style="--c:#ff9fc9"><i class="party-hat"></i><i class="party-cheeks"></i></div><div class="party-toon" style="--c:#cbbaff"><i class="party-hat"></i><i class="party-cheeks"></i></div><div class="party-toon" style="--c:#a9f0df"><i class="party-hat"></i><i class="party-cheeks"></i></div></div>
+<div class="party-sub">HAPPY NEW YEAR, GUYSSSS!! 🎆<br>LET'S MAKE THIS YEAR UNFORGETTABLE!!</div>
+<button class="party-close" onclick="closeParty()">OKAYYY, THAT WAS A BOOM 💗</button></div></div>
+<script>
+const wishes=["Semoga ada kabar baik yang datang tanpa diduga. 🌷","May you find the courage to start what you've been postponing. ✨","Semoga orang-orang baik selalu menemukan jalan ke hidup kalian. 🫶","I hope you get more reasons to laugh than reasons to worry. 💗","Semoga semua usaha kecil kalian tumbuh jadi sesuatu yang indah. 🌟","May 2027 bring you moments that feel like sunshine. ☀️"];
+const awards=["🏆 THE HUMAN SUNSHINE AWARD — for making days brighter.","🏆 THE MAIN CHARACTER ENERGY AWARD — keep being wonderfully you.","🏆 THE QUIETLY STRONG AWARD — for all the things you overcome.","🏆 THE GOOD VIBES AWARD — certified mood-lifter of 2027.","🏆 THE BIG DREAMER AWARD — may your plans find their wings."];
+function openParty(){const p=document.getElementById('partyOverlay');p.classList.add('active');confetti(180);fire(innerWidth*.25*devicePixelRatio,innerHeight*.28*devicePixelRatio);fire(innerWidth*.75*devicePixelRatio,innerHeight*.3*devicePixelRatio);fire(innerWidth*.5*devicePixelRatio,innerHeight*.18*devicePixelRatio)}
+function closeParty(){document.getElementById('partyOverlay').classList.remove('active')}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeParty()});
+function reveal(btn,id){let e=document.getElementById(id);e.classList.toggle('show');btn.textContent=e.classList.contains('show')?'CLOSE GIFT':'OPEN AGAIN';if(e.classList.contains('show'))confetti(22)}
+function randomWish(){let e=document.getElementById('wish');e.textContent=wishes[Math.floor(Math.random()*wishes.length)];e.classList.add('show');confetti(18)}
+function randomAward(){let e=document.getElementById('award');e.textContent=awards[Math.floor(Math.random()*awards.length)];e.classList.add('show');confetti(25)}
+function jar(i){let m=["You are allowed to grow at your own pace. Don't compare your chapter to someone else's. 🌱","Something good can begin with one small brave step. I hope you take it. 🌠","I hope you remember that you are loved, valued, and capable of beautiful things. ♡"];let e=document.getElementById('jarMsg');e.textContent=m[i];e.classList.add('show');confetti(15)}
+function confetti(n=65){let colors=['#ff9fc9','#ffe09a','#cbbaff','#a9f0df','#fff'];for(let i=0;i<n;i++){let x=document.createElement('i');x.className='conf';x.style.position='fixed';x.style.top='-20px';x.style.left=Math.random()*100+'vw';x.style.width='8px';x.style.height='13px';x.style.background=colors[Math.floor(Math.random()*colors.length)];x.style.zIndex='20';x.style.animation=`fall ${2+Math.random()*2.5}s linear forwards`;document.body.appendChild(x);setTimeout(()=>x.remove(),5000)}}
+function celebrate(){confetti(150);let t=document.getElementById('toast');t.classList.add('on');setTimeout(()=>t.classList.remove('on'),2400)}
+// Canvas night sky: twinkling stars, drifting sparkles and occasional fireworks.
+const canvas=document.getElementById('sky'),ctx=canvas.getContext('2d');let w,h,stars=[],bursts=[];
+function resize(){w=canvas.width=innerWidth*devicePixelRatio;h=canvas.height=innerHeight*devicePixelRatio;canvas.style.width=innerWidth+'px';canvas.style.height=innerHeight+'px';stars=Array.from({length:Math.min(130,Math.floor(innerWidth/5))},()=>({x:Math.random()*w,y:Math.random()*h,r:Math.random()*1.6+.3,a:Math.random(),s:Math.random()*.02+.005}))}
+addEventListener('resize',resize);resize();
+function fire(x,y){let colors=['#ffe09a','#ff9fc9','#cbbaff','#a9f0df'];let color=colors[Math.floor(Math.random()*colors.length)];for(let i=0;i<48;i++){let ang=Math.PI*2*i/48,spd=(Math.random()*2.7+1)*devicePixelRatio;bursts.push({x,y,vx:Math.cos(ang)*spd,vy:Math.sin(ang)*spd,life:55+Math.random()*25,color})}}
+let tick=0;function animate(){ctx.clearRect(0,0,w,h);for(let s of stars){s.a+=s.s;if(s.a>1||s.a<0)s.s*=-1;ctx.globalAlpha=.25+Math.abs(Math.sin(s.a))*0.7;ctx.fillStyle='#fff';ctx.beginPath();ctx.arc(s.x,s.y,s.r*devicePixelRatio,0,Math.PI*2);ctx.fill()}ctx.globalAlpha=1;
+bursts=bursts.filter(p=>p.life>0);for(let p of bursts){ctx.globalAlpha=Math.max(0,p.life/80);ctx.fillStyle=p.color;ctx.beginPath();ctx.arc(p.x,p.y,2*devicePixelRatio,0,Math.PI*2);ctx.fill();p.x+=p.vx;p.y+=p.vy;p.vy+=.018*devicePixelRatio;p.vx*=.985;p.life--}ctx.globalAlpha=1;
+tick++;if(tick%180===0&&bursts.length<100)fire(Math.random()*w*.8+w*.1,Math.random()*h*.45+h*.08);requestAnimationFrame(animate)}animate();
+document.addEventListener('click',e=>{if(e.target.closest('button')){let r=e.target.getBoundingClientRect();fire((r.left+r.width/2)*devicePixelRatio,(r.top+r.height/2)*devicePixelRatio)}});
+</script></body></html>
